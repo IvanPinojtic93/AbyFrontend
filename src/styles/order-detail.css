@@ -1,0 +1,125 @@
+.order-detail {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--c-primary, #b91c1c);
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-title {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.badge {
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge.success { background: var(--c-success-bg); color: var(--c-success); }
+.badge.pending { background: var(--c-info-bg); color: var(--c-info); }
+.badge.failed  { background: var(--c-error-bg, #fee2e2); color: var(--c-error, #dc2626); }
+
+.meta {
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.meta-row {
+  display: flex;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.meta-row:last-child {
+  border-bottom: none;
+}
+
+.meta-row dt {
+  width: 130px;
+  flex-shrink: 0;
+  font-weight: 600;
+  color: var(--c-text-primary);
+}
+
+.meta-row dd {
+  color: var(--c-text-muted, var(--c-text-subtle));
+  margin: 0;
+}
+
+.mono {
+  font-family: monospace;
+  font-size: 0.8rem;
+}
+
+.section-title {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.65rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--c-border);
+  font-size: 0.9rem;
+}
+
+th {
+  background: var(--c-bg-2);
+  font-weight: 600;
+}
+
+tfoot td {
+  border-top: 2px solid var(--c-border);
+  border-bottom: none;
+}
+
+.total-label {
+  text-align: right;
+  font-weight: 600;
+}
+
+.total-value {
+  font-weight: 700;
+}
+
+.state-msg {
+  color: var(--c-text-subtle);
+  padding: 2rem 0;
+}
+
+.error {
+  color: var(--c-error);
+}

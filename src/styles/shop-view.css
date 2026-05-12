@@ -1,0 +1,44 @@
+.shop {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.shop-title {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.state-msg {
+  text-align: center;
+  color: var(--c-text-muted);
+  padding: 3rem;
+}
+
+.error {
+  color: var(--c-error);
+}
+
+/* Two-column layout */
+.shop-layout {
+  display: flex;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Products area */
+.products-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  align-content: start;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}

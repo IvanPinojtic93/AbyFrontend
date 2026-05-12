@@ -1,0 +1,82 @@
+:root {
+  /* Primary (red) */
+  --c-primary: #dc2626;
+  --c-primary-hover: #b91c1c;
+  --c-primary-bg: rgba(220, 38, 38, 0.15);
+  --c-primary-light: #fca5a5;
+  --c-primary-dark: #991b1b;
+  --c-primary-text: #fecaca;
+
+  /* Surfaces */
+  --c-bg-header: #111;
+  --c-bg-1: #1a1a1a;
+  --c-bg-2: #1e1e1e;
+  --c-bg-3: #242424;
+  --c-bg-4: #2e2e2e;
+  --c-bg-5: #3e3e3e;
+
+  /* Borders */
+  --c-border-subtle: #333;
+  --c-border: #2e2e2e;
+  --c-border-medium: #444;
+  --c-border-strong: #555;
+
+  /* Text */
+  --c-text-bright: #fff;
+  --c-text-primary: #ccc;
+  --c-text-muted: #aaa;
+  --c-text-subtle: #888;
+  --c-text-faint: #666;
+  --c-text-dim: #555;
+
+  /* Focus ring */
+  --c-focus: #ef4444;
+
+  /* Status */
+  --c-success: #4ade80;
+  --c-success-bg: #14532d;
+  --c-warn: #facc15;
+  --c-warn-bg: #713f12;
+  --c-error: #f87171;
+  --c-error-bg: #450a0a;
+  --c-error-border: #7f1d1d;
+  --c-info: #93c5fd;
+  --c-info-bg: #1e3a5f;
+
+  /* Cart highlight */
+  --c-cart-bg: #1a0a0a;
+  --c-cart-border: #991b1b;
+  --c-cart-text: #fca5a5;
+
+  /* Typography */
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color-scheme: dark;
+  color: var(--c-text-muted);
+  background: #0f0f0f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--c-text-bright);
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0;
+}
+

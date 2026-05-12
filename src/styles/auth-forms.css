@@ -1,0 +1,93 @@
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 57px);
+}
+
+.auth-card {
+  width: 380px;
+  padding: 2rem;
+  border: 1px solid var(--c-border);
+  border-radius: 10px;
+  background: var(--c-bg-1);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.field label {
+  font-size: 0.875rem;
+  margin-bottom: 0.3rem;
+  color: var(--c-text-muted);
+}
+
+.field input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--c-border-medium);
+  border-radius: 6px;
+  font-size: 1rem;
+  background: var(--c-bg-3);
+  color: inherit;
+}
+
+.field input:focus {
+  outline: 2px solid var(--c-focus);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.65rem;
+  background: var(--c-primary);
+  color: var(--c-text-bright);
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: var(--c-primary-hover);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: var(--c-error);
+  font-size: 0.875rem;
+  margin: 0.25rem 0;
+}
+
+.switch-link {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--c-text-subtle);
+  margin-top: 1rem;
+}
+
+.link-btn {
+  background: transparent;
+  border: none;
+  color: var(--c-primary-light);
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.link-btn:hover {
+  color: var(--c-cart-text);
+}

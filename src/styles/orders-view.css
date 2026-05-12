@@ -1,0 +1,93 @@
+.orders-view {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.page-title {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.state-msg,
+.empty {
+  color: var(--c-text-subtle);
+  padding: 2rem 0;
+}
+
+.count {
+  font-size: 0.875rem;
+  color: var(--c-text-subtle);
+  margin-bottom: 0.75rem;
+}
+
+.error {
+  color: var(--c-error);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--c-border);
+  font-size: 0.9rem;
+}
+
+th {
+  background: var(--c-bg-2);
+  font-weight: 600;
+  color: var(--c-text-primary);
+}
+
+tr:hover td {
+  background: var(--c-bg-2);
+}
+
+.mono {
+  font-family: monospace;
+  color: var(--c-text-subtle);
+  font-size: 0.8rem;
+}
+
+.address-cell {
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--c-text-muted);
+}
+
+.badge {
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge.purchased,
+.badge.success {
+  background: var(--c-success-bg);
+  color: var(--c-success);
+}
+
+.badge.active,
+.badge.pending {
+  background: var(--c-info-bg);
+  color: var(--c-info);
+}
+
+.badge.failed {
+  background: var(--c-error-bg, #fee2e2);
+  color: var(--c-error, #dc2626);
+}
+
+.clickable-row {
+  cursor: pointer;
+}

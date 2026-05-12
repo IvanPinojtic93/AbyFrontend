@@ -1,0 +1,257 @@
+.product-page {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid var(--c-border-medium);
+  color: var(--c-text-muted);
+  border-radius: 6px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.back-btn:hover {
+  color: var(--c-text-bright);
+  border-color: var(--c-text-faint);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media (max-width: 640px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Info panel */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.tag-chip {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  background: var(--c-bg-2);
+  color: var(--c-text-muted);
+  border: 1px solid var(--c-bg-5);
+  border-radius: 12px;
+}
+
+.product-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.sold-out-banner {
+  display: inline-block;
+  background: var(--c-error);
+  color: var(--c-text-bright);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.product-desc {
+  color: var(--c-text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--c-cart-text);
+}
+
+/* Action panel */
+.action-panel {
+  background: var(--c-bg-1);
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stock-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.stock-label {
+  font-size: 0.875rem;
+  color: var(--c-text-subtle);
+}
+
+.stock-value {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.stock-value.ok {
+  color: var(--c-success);
+}
+
+.stock-value.low {
+  color: var(--c-warn);
+}
+
+.stock-value.out {
+  color: var(--c-error);
+  font-size: 0.875rem;
+}
+
+.stock-value.loading {
+  color: var(--c-text-dim);
+}
+
+.stock-value.error {
+  color: var(--c-error);
+}
+
+.in-cart-note {
+  font-size: 0.825rem;
+  color: var(--c-cart-text);
+  background: var(--c-cart-bg);
+  border: 1px solid var(--c-cart-border);
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.qty-btn {
+  width: 36px;
+  height: 36px;
+  background: var(--c-bg-4);
+  color: inherit;
+  border: 1px solid var(--c-border-medium);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background 0.15s;
+}
+
+.qty-btn:hover:not(:disabled) {
+  background: var(--c-bg-5);
+}
+
+.qty-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.qty-display {
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-width: 28px;
+  text-align: center;
+}
+
+.qty-input {
+  width: 60px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: var(--c-bg-4);
+  color: inherit;
+  border: 1px solid var(--c-border-medium);
+  border-radius: 6px;
+  padding: 0.3rem 0.4rem;
+}
+
+.qty-input:focus {
+  outline: 2px solid var(--c-focus);
+}
+
+.qty-hint {
+  font-size: 0.78rem;
+  color: var(--c-text-faint);
+  margin: 0;
+}
+
+.qty-total {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--c-cart-text);
+  margin: 0;
+}
+
+.at-max-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.reduce-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--c-cart-bg);
+  border: 1px solid var(--c-cart-border);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+}
+
+.reduce-label {
+  font-size: 0.82rem;
+  color: var(--c-cart-text);
+  flex: 1;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--c-primary);
+  color: var(--c-text-bright);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: var(--c-primary-hover);
+}
+
+.unavailable {
+  text-align: center;
+  color: var(--c-error);
+  font-size: 0.9rem;
+  padding: 0.5rem 0;
+}
+
+.error-note {
+  color: var(--c-error);
+  font-size: 0.825rem;
+  margin: 0;
+}
