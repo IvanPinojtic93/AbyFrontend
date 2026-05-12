@@ -4,3 +4,4 @@ dist
 .gitignore
 *.md
 .env*.local
+docker-compose.override.yml
